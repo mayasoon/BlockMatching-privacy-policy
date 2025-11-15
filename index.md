@@ -1,6 +1,6 @@
 Privacy Policy
 
-Last updated: November 13, 2025
+Last updated: November 15, 2025
 
 Thank you for playing our BlockMatching (“the App”). Your privacy is very important to us. This Privacy Policy explains how we handle your information when you use our App.
 
